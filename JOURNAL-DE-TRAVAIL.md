@@ -1,4 +1,4 @@
-# Journal de travail : TD E-commerce FlightPHP
+ Journal de travail : TD E-commerce FlightPHP
 
 > Fichier à remplir **pendant** le TD (et non à la fin) et à rendre à la racine du dépôt Git, sous le nom `JOURNAL-DE-TRAVAIL.md`.
 > Chaque ligne doit permettre d'identifier **qui** a fait **quoi**, **quand**, avec **quel commit** et **quel prompt**.
@@ -36,7 +36,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | ETU004735 | pdf TD-ecommerce, recherche google  | termine | |
 | 1 | Table `categorie`, menu issu de la base |ETU005042|claude|termine| |
-| 2 | Table `produit`, liste des produits d'une catégorie |ETU005042||termine| |
+| 2 | Table `produit`, liste des produits d'une catégorie |ETU005042||en cours| |
 | 3 | Fiche produit | ETU004735 | | en cours | |
 | 4 | Backoffice : ajout et liste | | | | |
 | 5 | Backoffice : modification | | | | |
