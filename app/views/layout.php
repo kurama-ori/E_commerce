@@ -1,3 +1,4 @@
+<?php // app/views/layout.php ?>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -7,11 +8,11 @@
     <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
-<?php include __DIR__ . '/partials/header.php'; ?>
+<?= $header ?>
 <main class="container">
-    <?= $content ?>
+    <?= $contenu ?>
 </main>
-<?php include __DIR__ . '/partials/footer.php'; ?>
+<?= $footer ?>
 <script src="/assets/js/main.js"></script>
 </body>
 </html>
