@@ -22,7 +22,7 @@
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
 | 1 | Andriamalala|Magy Tsitoha | ETU004735 | andriamalalatsitoha@gmail.com | kurama-ori |
-| 2 | | | | | |
+| 2 |RAZAFIMBELO|Anjarasoa Johan|ETU005042|anjarasoajohan11@gmail.com|JohanRAZA|
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -35,8 +35,8 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | ETU004735 | pdf TD-ecommerce, recherche google  | termine | |
-| 1 | Table `categorie`, menu issu de la base | | | | |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
+| 1 | Table `categorie`, menu issu de la base |ETU005042|claude|termine| |
+| 2 | Table `produit`, liste des produits d'une catégorie |ETU005042||termine| |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
 | 5 | Backoffice : modification | | | | |
