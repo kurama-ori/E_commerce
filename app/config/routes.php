@@ -1,28 +1,34 @@
 <?php
-// Accueil
-
 use App\Models\ProduitModel;
+use App\Controllers\AdminController;
 
-Flight::route('/', function() {
+require_once __DIR__ . '/../Models/ProduitModel.php';
+require_once __DIR__ . '/../Controllers/AdminController.php';
 
-    $cats = [];
-    Flight::render('partials/header', ['categories' => $cats], 'header');
-    Flight::render('partials/footer', [], 'footer');
-    Flight::render('home', [], 'contenu');
-    Flight::render('layout', ['titre' => 'Accueil']);
+Flight::route('/', function () {
+    Flight::render('home', ['titre' => 'Accueil']);
 });
 
 Flight::route('/produit/@id:[0-9]+', function ($id) {
-
-    require_once __DIR__ . '/../Models/ProduitModel.php';
-
     $model = new ProduitModel(Flight::db());
     $produit = $model->fiche_produit($id);
-
     if (!$produit) {
         Flight::notFound();
         return;
     }
-
-    Flight::render('single-product', ['produit' => $produit]);
+    Flight::render('single-product', [
+        'produit' => $produit
+    ]);
 });
+Flight::route('GET /admin/produits', [
+    'App\Controllers\AdminController',
+    'produits'
+]);
+Flight::route('GET /admin/produits/ajout', [
+    'App\Controllers\AdminController',
+    'ajoutForm'
+]);
+Flight::route('POST /admin/produits/ajout', [
+    'App\Controllers\AdminController',
+    'ajout'
+]);

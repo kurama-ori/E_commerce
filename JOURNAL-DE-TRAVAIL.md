@@ -14,7 +14,7 @@
 | Date du TD | 15-12-2026 |
 | Dépôt Git (URL) | https://github.com/kurama-ori/E_commerce |
 | Branche rendue | `main` |
-| Dernier commit rendu (hash) | |
+| Dernier commit rendu (hash) | 17:05 |
 | Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/kurama-ori/E_commerce.git  |
 
 ### Membres du groupe
@@ -38,7 +38,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | 1 | Table `categorie`, menu issu de la base |ETU005042|claude|termine| |
 | 2 | Table `produit`, liste des produits d'une catégorie |ETU005042||en cours| |
 | 3 | Fiche produit | ETU004735 | aide Ia avec la les erreur 500 | Termine |  |
-| 4 | Backoffice : ajout et liste | | | | |
+| 4 | Backoffice : ajout et liste | ETU004735 | aide avec les redirection (IA) | Termine |  |
 | 5 | Backoffice : modification | | | | |
 | 6 | Backoffice : suppression, photos multiples | | | | |
 | 7 | CRUD catégorie, validations | | | | |

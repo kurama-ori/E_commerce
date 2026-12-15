@@ -1,24 +1,59 @@
-<?php $edit = $produit !== null; ?>
-<h1><?= $edit ? 'Modifier le produit' : 'Nouveau produit' ?></h1>
-<form method="post" enctype="multipart/form-data" class="form"
-      action="<?= $edit ? '/admin/produits/' . $produit['id'] : '/admin/produits' ?>">
-    <label>Nom <input type="text" name="nom" required value="<?= htmlspecialchars($produit['nom'] ?? '') ?>"></label>
-    <label>Description <textarea name="description" rows="4"><?= htmlspecialchars($produit['description'] ?? '') ?></textarea></label>
-    <label>Prix <input type="number" step="0.01" name="prix" required value="<?= $produit['prix'] ?? '' ?>"></label>
-    <label>Stock <input type="number" name="stock" value="<?= $produit['stock'] ?? 0 ?>"></label>
-    <label>Catégorie
-        <select name="categorie_id">
-            <option value="">-- Aucune --</option>
-            <?php foreach ($categories as $c): ?>
-                <option value="<?= $c['id'] ?>" <?= ($produit['categorie_id'] ?? null) == $c['id'] ? 'selected' : '' ?>>
-                    <?= htmlspecialchars($c['nom']) ?>
-                </option>
-            <?php endforeach; ?>
-        </select>
-    </label>
-    <label>Photo <input type="file" name="photo" accept="image/*"></label>
-    <?php if ($edit && $produit['photo']): ?>
-        <img src="/uploads/<?= htmlspecialchars($produit['photo']) ?>" width="100">
-    <?php endif; ?>
-    <button class="btn" type="submit">Enregistrer</button>
-</form>
+
+<div class="card shadow-sm">
+    <div class="card-body">
+
+        <form action="/admin/produits/ajout" method="POST" enctype="multipart/form-data">
+
+            <div class="mb-3">
+                <label class="form-label">Nom du produit</label>
+                <input type="text" name="nom" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Prix (Ar)</label>
+                <input type="number" name="prix" class="form-control" min="0" step="0.01" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Description</label>
+                <textarea name="description" class="form-control" rows="4"></textarea>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Note</label>
+                <input type="number" name="note" class="form-control" min="0" max="5" step="0.1">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Catégorie</label>
+
+                <select name="categorie_id" class="form-select" required>
+
+                    <option value="">Choisir une catégorie</option>
+
+                    <?php foreach ($categories as $c): ?>
+                        <option value="<?= $c['id'] ?>">
+                            <?= htmlspecialchars($c['nom']) ?>
+                        </option>
+                    <?php endforeach; ?>
+
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Photo</label>
+                <input type="file" name="photo" class="form-control" accept="image/jpeg,image/png,image/webp">
+            </div>
+
+            <button type="submit" class="btn btn-success">
+                Enregistrer
+            </button>
+
+            <a href="/admin/produits" class="btn btn-secondary">
+                Annuler
+            </a>
+
+        </form>
+
+    </div>
+</div>
