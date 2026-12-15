@@ -1,0 +1,13 @@
+{
+    "name": "examen/e-commerce",
+    "description": "TD E-commerce FlightPHP",
+    "require": {
+        "php": ">=8.0",
+        "flightphp/core": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "app\\": "app/"
+        }
+    }
+}
