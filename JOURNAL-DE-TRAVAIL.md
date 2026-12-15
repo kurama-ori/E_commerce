@@ -66,19 +66,25 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure : 16 : 30 **
+- **Auteur :** Tsitoha
+- **Outil et modèle : ChatGPT** 
+- **Étape concernée : liste deroulant admin **
+- **Objectif visé :resoudre eurreur 500  **
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+# 500 Internal Server Error
+
+### Call to undefined method App\Models\ProduitModel::listeCategories() (0)
+
+\#0 /home/kurama/Images/examenS3/ecommerce/E_commerce/vendor/flightphp/core/flight/core/Dispatcher.php(344): App\Controllers\AdminController::ajoutForm() #1 /home/kurama/Images/examenS3/ecommerce/E_commerce/vendor/flightphp/core/flight/Engine.php(659): flight\core\Dispatcher->execute(Array, Array) #2 /home/kurama/Images/examenS3/ecommerce/E_commerce/vendor/flightphp/core/flight/core/FilteredCallable.php(52): flight\Engine->\_start() #3 /home/kurama/Images/examenS3/ecommerce/E_commerce/vendor/flightphp/core/flight/core/Dispatcher.php(105): flight\core\FilteredCallable->\_\_invoke() #4 /home/kurama/Images/examenS3/ecommerce/E_commerce/vendor/flightphp/core/flight/Engine.php(149): flight\core\Dispatcher->run('start', Array) #5 /home/kurama/Images/examenS3/ecommerce/E_commerce/vendor/flightphp/core/flight/Flight.php(122): flight\Engine->\_\_call('start', Array) #6 /home/kurama/Images/examenS3/ecommerce/E_commerce/public/index.php(14): Flight::\_\_callStatic('start', Array) #7 {main}
+
+c est quoi le probleme ? 
 ```
 
-**Réponse de l'IA (résumé en 2 à 5 lignes) :**
+**Réponse de l'IA (résumé en 2 à 5 lignes) : L'erreur signifie que la méthode listeCategories() n'existe pas dans ton fichier ProduitModel.php.**
 
 > ...
 
@@ -91,11 +97,11 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 2
 
-- **Date et heure :**
-- **Auteur :**
-- **Outil et modèle :**
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :** 15/12/2026
+- **Auteur :** ETU4735
+- **Outil et modèle :** ChatGPT – GPT-6
+- **Étape concernée :** Backoffice – ajout et liste des produits
+- **Objectif visé :** Simplifier le contrôleur AdminController et corriger les erreurs rencontrées lors de l'affichage du backoffice.
 
 **Prompt envoyé :**
 
@@ -104,31 +110,34 @@ Un bloc par prompt. Copier le modèle.
 
 **Réponse de l'IA (résumé) :**
 
-> ...
+> 
 
 **Utilisation de la réponse :**
 
 - **Modifications faites par l'étudiant et raison :**
-- **Vérification :**
-- **Fichier(s) et commit concernés :**
-- **Explication personnelle :**
+- **Vérification :** 
+  - `Template file not found` : le fichier `admin/layout.php` 
+  - `Call to undefined method ProduitModel::listeCategories()` : 
+- **Fichier(s) et commit concernés :** `AdminController.php`, `ProduitModel.php`, `app/views/admin/layout.php`.
+- **Explication personnelle :** 
 
-*(ajouter autant de blocs que nécessaire)*
+---
 
 ### Récapitulatif des prompts
 
-| N° | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
+| N° | Auteur | Étape | Utilisation | Commit |
 |---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | ETU4735 | ajout | Erreur introuvable | 16:40 |
+| 2 | ETU4735 | Backoffice : ajout et liste | Modifiée et adaptée |  |
 
 ---
 
 ## 5. Difficultés rencontrées
 
-| Date | Auteur | Étape | Problème (message d'erreur exact) | Cause trouvée | Solution appliquée | Source utilisée (cours, documentation, IA, camarade) |
+| Date | Auteur | Étape | Problème | Cause trouvée | Solution appliquée | Source utilisée |
 |---|---|---|---|---|---|---|
-| | | | | | | |
+| 15/12/2026 | ETU4735 | Backoffice | `Template file not found: app/views/admin/layout.php` | Fichier layout.php manquant | Création du fichier `admin/layout.php` | Chatgpt/Gemini |
+| 15/12/2026 | ETU4735 | Ajout produit | `Call to undefined method App\Models\ProduitModel::listeCategories()` | Méthode absente dans le modèle | Ajout de la méthode `listeCategories()` dans ProduitModel | Chatgpt/Gemini |
 
 ---
 
@@ -136,16 +145,11 @@ Un bloc par prompt. Copier le modèle.
 
 ### Contribution de chaque membre
 
-Coller ici le résultat de la commande suivante, exécutée à la fin du TD :
-
 ```text
-git shortlog -sne --all
 ```
 
 | Membre | Nombre de commits | Part estimée du travail (%) | Parties réalisées |
 |---|---|---|---|
-| | | | |
-| | | | |
 
 ### Questions de compréhension (réponses individuelles, 3 lignes maximum)
 
